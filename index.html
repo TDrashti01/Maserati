@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maserati Websute</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Devicon CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <!-- BootStrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <nav class="navbar header navbar-expand-lg bg-none fixed-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fs-2 fw-medium" href="#">MASERATI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                <ul class="navbar-nav me-5 mb-2 mb-lg-0">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-light" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-light" href="#">Rides</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-light" href="#">Garage</a>
+                    </li>
+                    <li class="nav-item mx-2 dropdown">
+                        <a class="nav-link text-light dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-light" href="#">About</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-light rounded-0 me-5 px-4" type="submit">Start Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Banner Section -->
+        <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade pointer-event" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active circle"
+                    aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"
+                    class="circle" aria-current="true"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"
+                    class="circle"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"
+                    class="circle"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item hero-slide active d-block w-100" data-bs-interval="2000"
+                    style="background-image: url('images/hero-img.jpg');">
+                    <div class="overlay">
+                        <div class="container banner-content">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold">Welcome to Our Website</h1>
+                                <p class="my-4 fw-medium">
+                                    This is a bootstrap banner section with fixed background image
+                                    and smooth scrolling effect.
+                                </p>
+                                <a href="#"
+                                    class="btn hero-btn py-2 px-4 me-3 fw-bold text-light border-light border-2">Get
+                                    Started</a>
+                                <a href="#"
+                                    class="btn hero-btn py-2 px-4 fw-bold text-light border-light border-2">Learn
+                                    More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item hero-slide d-block w-100" data-bs-interval="2000"
+                    style="background-image: url('images/hero-img-2.jpeg');">
+                    <div class="overlay">
+                        <div class="container banner-content">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold">Luxury Sports Cars</h1>
+                                <p class="my-4 fw-medium">Experience speed, power, and elegance.</p>
+                                <a href="#"
+                                    class="btn hero-btn py-2 px-4 fw-bold text-light border-light border-2">Explore
+                                    Cars</a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item hero-slide d-block w-100" data-bs-interval="2000"
+                    style="background-image: url('images/hero-img-3.jpeg');">
+                    <div class="overlay">
+                        <div class="container banner-content">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold">SUV & Off-Road</h1>
+                                <p class="my-4 fw-medium">Built for adventure and comfort.</p>
+                                <a href="#" class="btn hero-btn py-2 px-4 fw-bold text-light border-light border-2">See
+                                    SUVs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-item hero-slide d-block w-100" data-bs-interval="2000"
+                    style="background-image: url('images/hero-img-4.jpeg');">
+                    <div class="overlay">
+                        <div class="container banner-content">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold">Electric Future</h1>
+                                <p class="my-4 fw-medium">Drive clean. Drive smart. Drive electric.</p>
+                                <a href="#" class="btn hero-btn py-2 px-4 fw-bold text-light border-light border-2">View
+                                    EV Models</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Car Specs Section -->
+        <section class="car-specs my-5">
+            <div class="container">
+                <div class="row text-center">
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>6.3L</h2>
+                        <small>V12</small>
+                        <p>ENGINE</p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>949</h2>
+                        <small>hp</small>
+                        <p>HORSEPOWER</p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>664</h2>
+                        <small>lb-ft</small>
+                        <p>TORQUE</p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>3</h2>
+                        <small>sec</small>
+                        <p>0-60</p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>+217</h2>
+                        <small>mph</small>
+                        <p>TOP SPEED</p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 spec-box">
+                        <h2>7</h2>
+                        <small>speed</small>
+                        <p>TRANSMISSION</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Feature Section -->
+        <section class="car-feature my-5">
+            <div class="container">
+                <div class="row g-0">
+
+                    <div class="col-lg-6">
+                        <div class="row g-0">
+
+                            <div class="col-md-6 col-12">
+                                <div class="feature-box teal">
+                                    <div class="feature-content">
+                                        <div class="icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                                        <h3 class="fw-medium">Power and speed unleashed</h3>
+                                        <small>Learn More →</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-12">
+                                <div class="feature-box">
+                                    <div class="feature-bg" style="background-image:url('images/car-feature-1.webp')">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-12">
+                                <div class="feature-box">
+                                    <div class="feature-bg" style="background-image:url('images/car-feature-2.webp')">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 col-12">
+                                <div class="feature-box white">
+                                    <div class="feature-content">
+                                        <div class="icon-circle"><i class="fa-solid fa-seedling text-success"></i></div>
+                                        <h3 class="fw-medium">Respectful to environment</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-12">
+                        <div class="big-image">
+                            <div class="big-image-content text-center">
+                                <div>
+                                    <h2 class="fw-bold">Drive the Future</h2>
+                                    <p>Performance meets innovation</p>
+                                    <a href="#" class="btn btn-outline-light">Explore Models</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Driving Section -->
+        <section class="driving-section my-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 ms-5 driving-content">
+                        <h1 class="fw-bold mb-3">Driving</h1>
+                        <h5 class="fw-light mb-3 fw-bold">What is it like on the road?</h5>
+                        <p class="small mb-4">
+                            Sample text. The XC90 uses the suspension from the S Series cars,
+                            so mostly it feels very similar. The wheelbase is shortened and the
+                            track narrowed by the simple means of different hubs and wheel offsets.
+                            Driving this vehicle is an experience designed to balance confidence, comfort, and
+                            performance in every situation. From the moment you take the wheel, the car feels composed
+                            and responsive, delivering a smooth ride.
+                        </p>
+                        <a href="#" class="btn btn-outline-light px-4 py-2 rounded-2">
+                            Read more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Info Section -->
+        <section class="my-5">
+            <div class="bg-light">
+                <div class="container section">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7 col-12 ps-5">
+                            <img src="images/car-info-1.png" class="img-fluid car-img" alt="car">
+                        </div>
+
+                        <div class="col-lg-4 col-12 text-hover px-md-auto">
+                            <h2 class="fw-bold fs-1 mb-3">Safe. Relaxing. Good to ride in.</h2>
+                            <p class="text-secondary">
+                                The Volvo XC60 sits right at the heart of the big-selling mid-size crossover crowd.
+                                It's handsome and luxurious, and wraps you in a safety blanket. The cabin is calm and
+                                beautifully crafted, isolating passengers from road noise while maintaining a strong
+                                connection to the drive itself.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #d8d8d8">
+                <div class="container section">
+                    <div class="row align-items-center">
+                        <div class="col-lg-5 col-12 ps-5 my-4 text-hover">
+                            <h2 class="fw-bold fs-1 mb-2">Overview</h2>
+                            <h5 class="text-secondary mb-3">What is it?</h5>
+                            <p class="text-secondary">
+                                The middle-of-the-road approach of some rivals is risky.
+                                The XC60 feels calm, elegant, and premium inside. The Volvo XC60 is a premium mid-size
+                                SUV
+                                that strikes a careful balance between practicality, elegance, and advanced technology.
+                            </p>
+                            <p class="text-secondary">
+                                While many rivals chase aggressive styling or sporty performance, the XC60 focuses on
+                                delivering a sense of calm confidence. It feels solid, secure, and exceptionally
+                                well-built,
+                                making it an ideal choice for drivers who value comfort and refinement over unnecessary
+                                flash.
+                            </p>
+                            <button class="read-btn mt-2 fw-medium">Read More</button>
+                        </div>
+
+                        <div class="col-lg-7 col-12 pe-5 my-4 text-end">
+                            <img src="images/car-info-2.jpg" class="img-fluid car-img2" alt="car rear">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Section -->
+        <section class="bg-light">
+            <div class="container py-5">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-4 col-6 mx-auto text-center text-lg-start">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-shield-heart feature-icon"></i>
+                            <p>Superb range of standard and optional safety technologies for complete peace of mind.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="fa-solid fa-gauge-high feature-icon"></i>
+                            <p>Elegant, spacious cabin designed for everyday comfort and long-distance relaxation.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="fa-solid fa-car-side feature-icon"></i>
+                            <p>Smooth ride quality with confident handling across city roads and highways.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 text-center">
+                        <img src="images/feature-1.png" class="img-fluid" alt="Car Top View">
+                    </div>
+
+                    <div class="col-lg-4 col-6 mx-auto text-center text-lg-end">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-truck-pickup feature-icon"></i>
+                            <p>Strong towing performance suitable for trailers, boats, and outdoor adventures.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="fa-solid fa-star feature-icon"></i>
+                            <p>Current generation delivers above-average predicted reliability and durability.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="fa-solid fa-shield feature-icon"></i>
+                            <p>Generous list of standard features that enhance convenience and driving confidence.</p>
+                            <button class="read-more">Read more</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dark Section -->
+        <section class="bg-section">
+            <div class="container bg-content">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="accent-line"></div>
+                        <h1 class="fw-bold mb-3">
+                            Take a journey,<br>bend space
+                        </h1>
+                        <p class="text-light opacity-75">
+                            Experience bold performance, cutting-edge design,
+                            and engineering that pushes boundaries.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container dark-content position-relative mx-auto">
+                <div class="row text-center text-md-start mb-5">
+                    <div class="col-md-4 col-12 my-4 feature-item2">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <h6 class="fw-bold">AGILITY</h6>
+                        <p class="text-secondary small">
+                            Built for speed with a 0-60 mph time of 3.2 seconds
+                        </p>
+                    </div>
+
+                    <div class="col-md-4 col-12 my-4 feature-item2">
+                        <i class="fa-solid fa-stopwatch"></i>
+                        <h6 class="fw-bold">PERFORMANCE</h6>
+                        <p class="text-secondary small">
+                            Accelerating from zero to 60 mph in 3.2 seconds
+                        </p>
+                    </div>
+
+                    <div class="col-md-4 col-12 my-4 feature-item2">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h6 class="fw-bold">CUTTING EDGE</h6>
+                        <p class="text-secondary small">
+                            Sharing nearly all its parts with the R8 LMS racer
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-text">FEATURES</div>
+                <div class="row">
+                    <div class="col-lg-4 col-12">
+                        <div class="accent"></div>
+                        <h4 class="fw-bold mb-4">Tech Specs</h4>
+
+                        <table class="table table-dark table-hover table-striped table-borderless spec-table">
+                            <tr>
+                                <td>Engine displacement</td>
+                                <td class="text-end">5204 cc</td>
+                            </tr>
+                            <tr>
+                                <td>Maximum power</td>
+                                <td class="text-end">602 bhp @ 8250 rpm</td>
+                            </tr>
+                            <tr>
+                                <td>Maximum torque</td>
+                                <td class="text-end">560 Nm @ 6500 rpm</td>
+                            </tr>
+                            <tr>
+                                <td>Turning radius</td>
+                                <td class="text-end">5.9 m</td>
+                            </tr>
+                            <tr>
+                                <td>Drive type</td>
+                                <td class="text-end">AWD</td>
+                            </tr>
+                            <tr>
+                                <td>Fuel system</td>
+                                <td class="text-end">Direct Injection</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collection Section -->
+        <div class="container my-5 py-5">
+            <div class="row gx-4 gy-5">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-1.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Lamborghini Urus</h5>
+                                <p>Luxury SUV</p>
+                            </div>
+                            <div class="price">$650 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-2.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Aston Martin DBX</h5>
+                                <p>Luxury SUV</p>
+                            </div>
+                            <div class="price">$580 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-3.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Bugatti Mistral W16</h5>
+                                <p>Hypercar</p>
+                            </div>
+                            <div class="price">$1200 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-4.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Bentley Bentayga</h5>
+                                <p>Luxury SUV</p>
+                            </div>
+                            <div class="price">$900 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-5.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Rolls Royce Cullinan</h5>
+                                <p>Ultra Luxury</p>
+                            </div>
+                            <div class="price">$1050 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="col-lg-4 col-md-6 col-12 mx-auto">
+                    <div class="collection">
+                        <img src="images/collection-6.png">
+                        <div class="collection-info d-flex justify-content-between align-items-end">
+                            <div>
+                                <h5>Bentley Continental</h5>
+                                <p>Grand Tourer</p>
+                            </div>
+                            <div class="price">$1500 <small>/day</small></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- LEFT CONTENT -->
+                    <div class="col-lg-6">
+                        <div class="about-tag">MASERATI</div>
+                        <h1 class="fw-bold mb-4"> A Car Company </h1>
+
+                        <p class="text-secondary">
+                            A premium car is more than just a mode of transportation—it represents comfort, performance,
+                            and refined design. Crafted with attention to detail, it delivers a smooth and confident
+                            driving experience across city roads and highways. Advanced technology enhances safety and
+                            convenience, while the elegant interior creates a calm, luxurious environment for every
+                            journey. Powerful yet efficient engines ensure responsive performance without compromising
+                            comfort. Whether driven for business, leisure, or special occasions, a luxury car offers
+                            unmatched sophistication and reliability, turning every drive into an experience defined by
+                            style, precision, and modern innovation.
+                        </p>
+
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-check"></i> Sports and Luxury Cars</li>
+                            <li><i class="fa-solid fa-check"></i> Economy Cars</li>
+                        </ul>
+
+                        <button class="btn-about">Read More</button>
+                    </div>
+
+                    <!-- RIGHT IMAGE -->
+                    <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                        <div class="about-img">
+                            <img src="images/about.png" alt="About Girl">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Video Section -->
+        <section class="about-video my-5">
+            <div class="play-icon">
+                <i class="fa-solid fa-play"></i>
+            </div>
+        </section>
+
+        <!-- Car Category Section -->
+        <section>
+            <div class="container my-5 py-5">
+                <h2 class="fw-bold fs-1 ms-3 mb-5" style="color: #00e5d0;">Car Category</h2>
+
+                <div class="row gx-4 gy-5">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="car-card">
+                            <img src="images/category-1.jpeg" alt="Car Category Image">
+                            <div class="car-title">Mercedes-Benz</div>
+                            <div class="car-arrow"><i class="fa-solid fa-up-right-from-square"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="car-card">
+                            <img src="images/category-3.jpeg" alt="Car Category Image">
+                            <div class="car-title text-light">BMW</div>
+                            <div class="car-arrow"><i class="fa-solid fa-up-right-from-square"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="car-card">
+                            <img src="images/category-2.jpeg" alt="Car Category Image">
+                            <div class="car-title">Audi</div>
+                            <div class="car-arrow"><i class="fa-solid fa-up-right-from-square"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="car-card">
+                            <img src="images/category-4.jpeg" alt="Car Category Image">
+                            <div class="car-title text-light">Porsche</div>
+                            <div class="car-arrow"><i class="fa-solid fa-up-right-from-square"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garage Section -->
+        <section class="garage">
+            <div class="container-fluid">
+                <div class="row g-0">
+
+                    <div class="col-lg-3 col-12">
+                        <div class="garage-info fw-bold">
+                            <h6>CARS IN</h6>
+                            <h2 class="fs-1">SELLER'S<br>GARAGE</h2>
+                            <span style="color:#00e5d0;">8 CARS</span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-9 col-12">
+                        <div class="garage-scroll">
+                            <div class="row g-0">
+                                <div class="col-md-6 col-12">
+                                    <div class="garage-card">
+                                        <img src="images/garage-1.jpg">
+                                        <div class="garage-text">
+                                            <h6 class="my-0">2012 FERRARI</h6>
+                                            <h3 class="display-4 my-0" style="font-family: serif;">F12</h3>
+                                            <p class="fw-bold my-0" style="color: #00e5d0;">SUPERCARS</p>
+                                            <p class="fw-bold">£350,000</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-12">
+                                    <div class="garage-card">
+                                        <img src="images/garage-2.jpg">
+                                        <div class="garage-text">
+                                            <h6 class="my-0">2018 FERRARI</h6>
+                                            <h3 class="display-4 my-0" style="font-family: serif;">GTC4 LUSSO</h3>
+                                            <p class="fw-bold my-0" style="color: #00e5d0;">SUPERCARS</p>
+                                            <p class="fw-bold">£400,000</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Section -->
+        <div class="container-fluid my-5 mx-0">
+            <div class="book">
+                <div class="book-discount fw-bold">
+                    <h2>50%</h2>
+                    <p>For everyone<br>Maserari cars</p>
+                </div>
+                <div class="book-content d-flex align-items-center">
+                    <div>
+                        <h1 class="fw-bold mb-5 display-2 fst-italic">
+                            Book Maserati with<br>a big discount
+                        </h1>
+                        <a href="#" class="btn btn-primary mt-2 fw-bold">Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Service Section -->
+        <section class="services my-5 py-5">
+            <div class="container">
+                <div class="row gx-4 gy-5">
+
+                    <!-- ITEM 1 -->
+                    <div class="col-md-6 col-12 my-4">
+                        <div class="service-item">
+                            <img src="images/service-1.jpeg">
+                            <div class="service-overlay">
+                                <span class="mx-4">01</span>
+                                <h2 class="mx-4">Dynamic Design</h2>
+                                <p class="mx-4">
+                                    Bold exterior styling with aggressive lines,
+                                    aerodynamic performance, and signature BMW M identity. The exterior design delivers
+                                    a bold and athletic presence, combining sharp lines, sculpted surfaces, and
+                                    aerodynamic efficiency to create a powerful visual impact on the road. Every detail
+                                    is engineered to enhance performance while maintaining a premium and modern
+                                    appearance that reflects precision.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 2 -->
+                    <div class="col-md-6 col-12 my-4">
+                        <div class="service-item">
+                            <img src="images/service-2.jpeg">
+                            <div class="service-overlay">
+                                <span class="mx-4">02</span>
+                                <h2 class="mx-4">M TwinPower Turbo</h2>
+                                <p class="mx-4">
+                                    High-performance V8 engine delivering extreme power,
+                                    precision engineering, and racing-inspired technology.
+                                    Advanced engineering and high-performance technology work together to produce
+                                    exceptional power, responsiveness, and efficiency. The engine is designed to deliver
+                                    instant acceleration, smooth power delivery, and consistent performance under all
+                                    driving conditions, ensuring a thrilling experience whether on highways.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 3 -->
+                    <div class="col-md-6 col-12 my-4">
+                        <div class="service-item">
+                            <img src="images/service-3.jpeg">
+                            <div class="service-overlay">
+                                <span class="mx-4">03</span>
+                                <h2 class="mx-4">Interior Design</h2>
+                                <p class="mx-4">
+                                    Driver-focused cockpit with premium materials,
+                                    advanced digital displays, and M sport detailing. The interior is crafted to provide
+                                    a perfect balance between luxury and sport, featuring high-quality materials,
+                                    ergonomic seating, and a driver-focused layout. Digital displays, intuitive
+                                    controls, and refined finishes create an immersive environment that enhances
+                                    comfort, connectivity, and driving enjoyment for both driver and passengers..
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 4 -->
+                    <div class="col-md-6 col-12 my-4">
+                        <div class="service-item">
+                            <img src="images/service-4.jpeg">
+                            <div class="service-overlay">
+                                <span class="mx-4">04</span>
+                                <h2 class="mx-4">Driving Technology</h2>
+                                <p class="mx-4">
+                                    Intelligent systems enhance control, safety,
+                                    and provide a pure, thrilling driving experience. Intelligent driving systems and
+                                    cutting-edge technology support safety, control, and precision at every moment.
+                                    These advanced features adapt to road conditions in real time, improving stability,
+                                    handling, and confidence while delivering a smooth, controlled, and engaging driving
+                                    experience that meets modern performance expectations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Vloger Section -->
+        <section class="vlogers mb-5">
+            <div class="container text-center">
+                <h2>Our Followers</h2>
+
+                <div class="row">
+                    <div class="col-md-4 col-12 my-3">
+                        <div class="vloger-box">
+                            <i class="fab fa-twitter"></i>
+                            <p>Twitter</p>
+                            <h3>1300</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 my-3">
+                        <div class="vloger-box">
+                            <i class="fab fa-facebook-f"></i>
+                            <p>Facebook</p>
+                            <h3>1300</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 my-3">
+                        <div class="vloger-box">
+                            <i class="fab fa-instagram"></i>
+                            <p>Instagram</p>
+                            <h3>1300</h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Partner Section -->
+        <section class="partners">
+            <div class="container">
+                <h4>Official partners</h4>
+
+                <div class="row justify-content-center align-items-center partner-logos text-center">
+                    <div class="col my-4"><img src="images/partner-1.png"></div>
+                    <div class="col my-4"><img src="images/partner-2.png"></div>
+                    <div class="col my-4"><img src="images/partner-3.png"></div>
+                    <div class="col my-4"><img src="images/partner-4.jpeg"></div>
+                    <div class="col my-4"><img src="images/partner-5.png"></div>
+                    <div class="col my-4"><img src="images/partner-6.png"></div>
+                    <div class="col my-4"><img src="images/partner-7.png"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="row text-center justify-content-center align-items-center">
+
+                    <div class="col-md-6 mb-3">
+                        <strong class="mb-0">Stay updated</strong><br>
+                        <p>Receive the latest news.</p>
+                        <form class="d-flex">
+                            <input type="email" class="form-control me-2" placeholder="Enter Your E-mail">
+                            <button class="btn btn-danger">Subscribe</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 col-12 my-4">
+                    <h3>About</h3>
+                    <a href="#">How it works</a><br>
+                    <a href="#">Careers</a><br>
+                    <a href="#">About us</a><br>
+                    <a href="#">Media</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12 my-4">
+                    <h3>Community</h3>
+                    <a href="#">Against Discrimination</a><br>
+                    <a href="#">Invite friends</a><br>
+                    <a href="#">Gift cards</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12 my-4">
+                    <h3>Become seller</h3>
+                    <a href="#">Add your vehicle</a><br>
+                    <a href="#">Business account</a><br>
+                    <a href="#">Resource Center</a><br>
+                    <a href="#">Community</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12 my-4">
+                    <h3>Bookings support</h3>
+                    <a href="#">Help Center</a><br>
+                    <a href="#">Support</a><br>
+                    <a href="#">Trust & Safety</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- BootStrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const scrollBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            scrollBtn.style.display = window.scrollY > 300 ? 'flex' : 'none';
+        });
+
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
